@@ -149,6 +149,7 @@ GameObject:
   - component: {fileID: 5314219640807942715}
   - component: {fileID: 2379939822769769345}
   - component: {fileID: 1856464145234613190}
+  - component: {fileID: 2124022096924947222}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -224,3 +225,24 @@ MonoBehaviour:
   playerCamera: {fileID: 8550602619497922999}
   mouseSensitivity: 100
   maxLookAngle: 85
+--- !u!114 &2124022096924947222
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5906535136654167370}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27f2daec5ec0fb04cb954f7563bf586b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WaterReview20260923.WaterRippleInteractor
+  simulation: {fileID: 0}
+  contactCollider: {fileID: 2379939822769769345}
+  radius: 0.65
+  contactMargin: 0.12
+  splashStrength: 1.5
+  wakeStrength: 0.5
+  minInterval: 0.1
+  wakeSpacing: 0.25
+  minWakeSpeed: 0.2

@@ -1,0 +1,97 @@
+{
+  "prompt": "Fine Sand — ambientCG Ground055S (CC0 colour reference)",
+  "width_mm": 1500,
+  "height_mm": 1500,
+  "joint_mm": 0,
+  "pattern": "stack_bond",
+  "finish": "Matte",
+  "resolution": 2048,
+  "revit": {
+    "pattern_type": "MODEL",
+    "paper_scale": 50
+  },
+  "studio": {
+    "version": 1,
+    "use_ai": false,
+    "catalogue_id": null,
+    "pattern": "stack_bond",
+    "rows": 2,
+    "columns": 2,
+    "joint_horizontal_mm": 0,
+    "joint_vertical_mm": 0,
+    "joint_color": "#c9c5ba",
+    "joint_adjustments": {
+      "brightness": 1,
+      "contrast": 1,
+      "saturation": 1,
+      "hue": 0,
+      "tint": "#ffffff",
+      "tint_amount": 0,
+      "invert": false
+    },
+    "joint_profile": "recessed",
+    "joint_depth_mm": 0,
+    "joint_shadow": 0.2,
+    "joint_texture": "smooth",
+    "adjustments": {
+      "brightness": 1,
+      "contrast": 1,
+      "saturation": 1,
+      "hue": 0,
+      "tint": "#ffffff",
+      "tint_amount": 0,
+      "invert": false
+    },
+    "tone_variation": 0,
+    "gradient_amount": 0,
+    "gradient_angle": 90,
+    "gradient_random": false,
+    "random_rotation": false,
+    "fill_rotation": 0,
+    "surface_scale": 1,
+    "edge_width_mm": 0,
+    "edge_style": "bevel",
+    "profile": "flat",
+    "profile_repetitions": 8,
+    "profile_depth_mm": 1,
+    "surface_finish": "smooth",
+    "finish_scale": 8,
+    "relief_mm": 1,
+    "normal_strength": 1,
+    "normal_convention": "opengl",
+    "roughness": 0.6,
+    "metalness": 0,
+    "bump": {
+      "source": "grayscale",
+      "brightness": 1,
+      "contrast": 1,
+      "opacity": 0.25,
+      "invert": false
+    },
+    "displacement": {
+      "source": "grayscale",
+      "brightness": 1,
+      "contrast": 1,
+      "opacity": 0.25,
+      "invert": false
+    },
+    "roughness_map": {
+      "source": "grayscale",
+      "brightness": 1,
+      "contrast": 1,
+      "opacity": 0.1,
+      "invert": false
+    },
+    "metalness_map": {
+      "source": "none",
+      "brightness": 1,
+      "contrast": 1,
+      "opacity": 0,
+      "invert": false
+    },
+    "layers": [],
+    "seed": 42,
+    "express_joints": true,
+    "export_format": "png"
+  }
+}
